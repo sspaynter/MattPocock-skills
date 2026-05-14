@@ -1,28 +1,43 @@
 # Skills For People getting ahead with Claude
 
-## Quickstart (30-second setup)
+## Install
 
-1. **Install**
+### Claude Code
 
-   Add this marketplace branch to Claude Code or Claude CoWork:
+In the chat window:
+
+1. Add the marketplace:
 
    ```
-   /plugin marketplace add sspaynter/MattPocock-skills#ss42/to-share
+   /plugin marketplace add sspaynter/MattPocock-skills
    ```
 
-   Then install the plugin:
+2. Install the plugin:
 
    ```
    /plugin install MattPocock-skills
    ```
 
-2. **Reload** — in the chat window, type:
+3. Reload:
 
    ```
    /reload-plugins
    ```
 
-3. **Done** — skills are namespaced under `MattPocock-skills:` (e.g. `/MattPocock-skills:grill-me`, `/MattPocock-skills:handoff`).
+### Claude CoWork
+
+1. Open **Customize**.
+2. Under **Personal plugins**, click the **+**.
+3. Choose **Create Plugin → Add Marketplace**.
+4. Paste this URL:
+
+   ```
+   https://github.com/sspaynter/MattPocock-skills.git
+   ```
+
+5. Make sure the plugin is **enabled**.
+
+After install, skills are namespaced under `MattPocock-skills:` — e.g. `/MattPocock-skills:grill-me`, `/MattPocock-skills:handoff`.
 
 ## Why These Skills Exist
 
@@ -38,5 +53,3 @@ General workflow tools, not code-specific.
 - [**grill-me**](./skills/productivity/grill-me/SKILL.md) — Get relentlessly interviewed about a plan or design until every branch of the decision tree is resolved.
 - [**handoff**](./skills/productivity/handoff/SKILL.md) — Compact the current conversation into a handoff document so another agent can continue the work.
 - [**write-a-skill**](./skills/productivity/write-a-skill/SKILL.md) — Create new skills with proper structure, progressive disclosure, and bundled resources.
-
-### 
